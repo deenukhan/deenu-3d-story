@@ -55,18 +55,20 @@ Save everything in the story folder and show it in this order, short:
 5. **Character prompt**, in a code block → `character-prompt.txt`
 6. **Video prompt for Seedance 2.6**, in a code block → `video-prompt.txt` (longer than 30 seconds: one per scene, `video-prompt-1.txt`, `-2` …)
 
+Under the prompts, say in one line: make the character picture first, because the storyboard and the video both need it.
+
 Then ask what they want to change.
 
 ## Step 4: changes
-"Panel 2 feels too calm" means change panel 2 and leave the rest word for word the same. Give back only the new part, plus the matching shot in the video prompt, and save both. If the change touches the ending, the twist or who the characters are, send it through the two agents for one more round first.
+"Panel 2 feels too calm" means change panel 2 and leave the rest word for word the same. Give back only the new part, plus the matching shot in the video prompt (the panel list says which shot it is), and save both. If the change touches the ending, the twist or who the characters are, send it through the two agents for one more round first.
 
 ## Step 5: make it on Runway
-Every story needs two pictures before the video: the characters, then the storyboard.
+Every story needs two pictures before the video: the characters, then the storyboard. (Three when one character is enormous.)
 **With the Runway connector** (search your tools for "runway"; use only Runway's own tools): offer to do it. Say the price of the pictures, then make the character picture with Nano Banana 3, check it with `references/checks.md`, and make the storyboard with the character picture as its reference. Show both. After they approve, give the price of the Seedance 2.6 video, wait for the yes, and generate once with the pictures as references. 720p is enough for a first look.
 **Without it**, tell them:
 1. On Runway pick **Nano Banana 3**. Paste the character prompt, generate.
 2. Add that picture as a reference, paste the storyboard prompt, generate.
-3. Pick **Seedance 2.6**. Upload both pictures as references, paste the video prompt, set the length and shape written above it, generate.
+3. Pick **Seedance 2.6**. Upload the character picture (or pictures) and the storyboard as references, in the order written above the video prompt. Paste the prompt, set the length and shape, generate.
 
 When a clip is on this computer, run `python3 scripts/film.py sheet clip.mp4` and check it with `references/checks.md`.
 
